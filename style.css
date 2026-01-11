@@ -1,0 +1,139 @@
+/* 
+green button: #469165 
+
+paragraph text: black
+
+section title: #001931
+
+section sub-title text: #627382
+
+green text: #469165
+
+footer bg: #001931
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+.container {
+    margin: 0 auto;
+    /* background-color: red; */
+    height: 100px;
+    width: 1170px;
+}
+
+p {
+    font-size: 16px;
+}
+
+.btn-green {
+    border-radius: 4px;
+    background: #469165;
+    border: none;
+    color: white;
+    padding: 12px 15px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+nav {
+    width: 100%;
+    background: #ffffff;
+}
+
+.nav_section {
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_links a {
+    text-decoration: none;
+    padding: 0 16px;
+    color: black;
+    font-weight: 500;
+}
+
+.banner_section {
+    background: url(./images/hero-bg.png);
+    background-size: cover;
+    text-align: center;
+    padding: 150px 0;
+}
+
+.early_access {
+    display: flex;
+    justify-content: center;
+    color: #469165;
+    font-weight: 500;
+    align-items: center;
+    gap: 5px;
+    background-color: white;
+    width: fit-content;
+    padding: 5px 10px;
+    border-radius: 100px;
+    margin: 0 auto;
+}
+
+.banner_text {
+    margin: 16px 0;
+}
+
+.banner_text h1 {
+    font-size: 72px;
+    color: white;
+    line-height: 1.2;
+}
+
+.banner_text span {
+    color: #469165 ;
+}
+
+.banner_text p {
+    color: white;
+    margin: 8px auto;
+    width: 700px;
+    line-height: 2;
+
+}
+
+.banner_btn {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 32px 0;
+}
+
+.banner_btn button:first-child {
+    border-radius: 4px;
+    background: #469165;
+    border: none;
+    color: white;
+    padding: 12px 15px;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* margin: 0 auto; */
+}
+
+.banner_btn button:nth-child(2) {
+    border-radius: 4px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 12px 15px;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* margin: 0 auto; */
+}
