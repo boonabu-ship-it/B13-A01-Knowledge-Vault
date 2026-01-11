@@ -137,3 +137,45 @@ nav {
     gap: 10px;
     /* margin: 0 auto; */
 }
+
+.notes_section_title {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.notes_section_title h1 {
+    font-size: 48px;
+}
+
+.notes_section_title p {
+    margin-top: 16px;
+    color: #627382;
+}
+
+.notes_section_items {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+
+.notes_item {
+    text-align: center;
+}
+
+.notes_item img {
+    background: #F95555;
+    padding: 15px;
+    border-radius: 50%;
+    margin: 8px 0;
+}
+
+.notes_item h3 {
+    margin: 16px 0;
+    font-size: 24px;
+}
+
+.notes_item p {
+    margin: 16px 0;
+    color: #627382;
+}
