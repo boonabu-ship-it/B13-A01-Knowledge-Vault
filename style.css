@@ -21,8 +21,6 @@ footer bg: #001931
 
 .container {
     margin: 0 auto;
-    /* background-color: red; */
-    height: 100px;
     width: 1170px;
 }
 
@@ -178,4 +176,52 @@ nav {
 .notes_item p {
     margin: 16px 0;
     color: #627382;
+}
+
+.brain_section {
+    padding: 120px 0;
+}
+
+.brain_section_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brain_section_left {
+    width: 40%;
+}
+
+.brain_section_left img {
+    width: 100%;
+}
+
+.brain_section_right {
+    width: 60%;
+    padding: 0 60px;
+}
+
+.brain_section_right p:first-child {
+    color: #469165;
+    margin-bottom: 16px;
+}
+
+.brain_section_right h2 {
+    color: #001931;
+    font-size: 48px;
+
+}
+
+.brain_section_description {
+    color: #627382;
+    margin-top: 16px;
+    margin-bottom: 40px;
+}
+
+.brain_section_right ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin: 8px 0;
+    gap: 10px;
 }
