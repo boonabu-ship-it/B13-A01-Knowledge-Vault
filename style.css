@@ -29,6 +29,19 @@ p {
 }
 
 .btn-green {
+    color: #469165;
+    border-radius: 4px;
+    background: transparent;
+    border: 2px solid #469165;
+    padding: 12px 15px;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-green:hover {
     border-radius: 4px;
     background: #469165;
     border: none;
@@ -36,7 +49,10 @@ p {
     padding: 12px 15px;
     font-size: 16px;
     font-weight: 600;
+    border: 2px solid #469165;
 }
+
+
 
 nav {
     width: 100%;
@@ -110,21 +126,31 @@ nav {
 
 .banner_btn button:first-child {
     border-radius: 4px;
+    background: transparent;
+    color: white;
+    padding: 12px 15px;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid white;
+}
+
+.banner_btn button:first-child:hover {
+    border-radius: 4px;
     background: #469165;
     border: none;
     color: white;
     padding: 12px 15px;
     font-size: 16px;
     font-weight: 600;
-    display: flex;
-    align-items: center;
-    gap: 10px;
+    border: 2px solid #469165;
 }
 
 .banner_btn button:nth-child(2) {
     border-radius: 4px;
     background: transparent;
-    border: 2px solid white;
     color: white;
     padding: 12px 15px;
     font-size: 16px;
@@ -132,7 +158,18 @@ nav {
     display: flex;
     align-items: center;
     gap: 10px;
-    /* margin: 0 auto; */
+    border: 2px solid white;
+}
+
+.banner_btn button:nth-child(2):hover {
+    border-radius: 4px;
+    background: #469165;
+    border: none;
+    color: white;
+    padding: 12px 15px;
+    font-size: 16px;
+    font-weight: 600;
+    border: 2px solid #469165;
 }
 
 .notes_section_title {
@@ -254,7 +291,7 @@ nav {
 .early_access_container button {
     border-radius: 4px;
     background: #469165;
-    border: none;
+    border: 2px solid #469165;
     color: white;
     padding: 12px 15px;
     font-size: 16px;
